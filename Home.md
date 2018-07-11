@@ -8,6 +8,8 @@ https://teksystems.instructorled.training
 
 You will be assigned a number between 7962897201 - 7962897215. Wait for your machine assignment before logging in.
 
+## Interesting links
+
 Here are some interesting links to read before we kick off the course:
 
 * [Why I'd choose Jenkins over Maven](https://www.theserverside.com/opinion/Jenkins-vs-Maven-Compare-these-build-and-integration-tools)
