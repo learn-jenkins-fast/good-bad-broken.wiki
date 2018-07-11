@@ -1,0 +1,26 @@
+Welcome!!!
+
+## Virtual machines
+
+The first order of business is logging into our virtual machines.
+
+https://teksystems.instructorled.training
+
+You will be assigned a number between 7962897201 - 7962897215. Wait for your machine assignment before logging in.
+
+Here are some interesting links to read before we kick off the course:
+
+* [Why I'd choose Jenkins over Maven](https://www.theserverside.com/opinion/Jenkins-vs-Maven-Compare-these-build-and-integration-tools)
+
+* [Getting started with Jenkins CI: Install and Config](https://www.theserverside.com/tutorial/Need-a-CI-tool-Heres-a-Jenkins-tutorial-for-beginners)
+
+* [How to create your first Jenkins build job](https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-for-beginners)
+
+* [Using Jenkins environment variables in batch and shell scripts](https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs)
+
+* [Jenkins build jobs with parameters](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
+
+* [Quick fix for Jenkins plugin cert error](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/SunCertPathBuilderException-fix-for-Jenkins-plugin-download)
+
+
+
