@@ -4,7 +4,7 @@ https://github.com/learn-jenkins-fast/rock-paper-scissors.git
 
 dir /s /b *.java > file.lst
 
-javadoc -d C:\_javadoc @file.lst
+javadoc -d C:\\_javadoc @file.lst
 
 
 
