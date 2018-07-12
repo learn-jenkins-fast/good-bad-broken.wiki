@@ -13,6 +13,12 @@ https://teksystems.instructorled.training
 
 You will be assigned a number between 7962897201 - 7962897215. Wait for your machine assignment before logging in.
 
+Media Downloads
+
+Download media files that demonstrate the labs and demos by clicking on the green download button here:
+
+https://github.com/learn-jenkins-fast/media-files
+
 ## Interesting links
 
 Here are some interesting links to read before we kick off the course:
