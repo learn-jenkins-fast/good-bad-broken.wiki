@@ -1,9 +1,10 @@
 Welcome!!! Bookmark this page in your VM and even on your laptop. (**https://goo.gl/D1qeZg**)
 
+The shortened link (https://goo.gl/D1qeZg) points to this full URL:
+
 https://github.com/learn-jenkins-fast/rock-paper-scissors/wiki
 
 Short URL: **https://goo.gl/D1qeZg**
-
 ## Virtual machines
 
 The first order of business is logging into our virtual machines.
