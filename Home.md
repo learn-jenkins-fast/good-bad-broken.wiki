@@ -13,7 +13,7 @@ https://teksystems.instructorled.training
 
 You will be assigned a number between 7962897201 - 7962897215. Wait for your machine assignment before logging in.
 
-Media Downloads
+## Media Downloads
 
 Download media files that demonstrate the labs and demos by clicking on the green download button here:
 
