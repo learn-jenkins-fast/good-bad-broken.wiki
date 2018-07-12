@@ -7,9 +7,13 @@ dir /s /b *.java > file.lst
 javadoc -d C:\\_javadoc @file.lst
 
 #Jenkins Parameterized Build Example
+
 if "%generate_javadoc%"=="true" (
+
   dir /s /b *.java >file.lst
+
   javadoc -d %javadoc_location% @file.lst
+
 )
 
 
