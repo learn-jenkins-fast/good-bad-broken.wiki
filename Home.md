@@ -1,3 +1,16 @@
+# Welcome to Day 2!
+
+As we get going today, I'd like you to start your engines and create a little Jenkins Job. It will simply print out all of the environment variables.
+
+Directions for doing so are at this link:
+
+https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs
+
+It's a good little lab for starting off the day.
+
+
+
+
 # Code
 
 https://github.com/learn-jenkins-fast/rock-paper-scissors.git
