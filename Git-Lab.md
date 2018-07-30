@@ -9,6 +9,11 @@ You will also need this code:
 
 javadoc -d C:\_javadoc @file.lst
 
+Full tutorial can be found here:
+
+https://www.theserverside.com/tutorial/Attain-Jenkins-Git-integration-with-a-GitHub-pull-request
+
+
 
 
 
