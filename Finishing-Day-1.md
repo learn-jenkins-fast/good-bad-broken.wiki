@@ -14,5 +14,11 @@ Lab 6 - Skip this lab. We will cover it tomorrow.
 
 Lab 7 - If you have time, which you likely won't give this lab a try. It's actually a very short lab.
 
+## Video Downloads
+
+You can download videos of the lab here. Just click on the big green button and choose to download.
+
+https://github.com/learn-jenkins-fast/media-files
+
 
 
