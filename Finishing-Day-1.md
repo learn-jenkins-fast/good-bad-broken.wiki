@@ -20,5 +20,6 @@ You can download videos of the lab here. Just click on the big green button and 
 
 https://github.com/learn-jenkins-fast/media-files
 
+I'm here if you have any questions. Ask away!
 
 
