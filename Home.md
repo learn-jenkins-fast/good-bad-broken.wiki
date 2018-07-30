@@ -10,6 +10,8 @@ Short URL: **https://goo.gl/D1qeZg**
 
 You should have student guides and lab guides. Check your email for a link to download those resources.
 
+## Getting started assignment
+
 As we prepare to start, I am assigning the Introduction section as required reading. 
 ## Virtual machines
 
