@@ -39,6 +39,10 @@ Here are some interesting links to read before we kick off the course:
 
 * [How to create your first Jenkins build job](https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-for-beginners)
 
+* [Jenkins Git integration with GitHub](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
+
+[Parameterized Jenkins Build](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
+
 * [Using Jenkins environment variables in batch and shell scripts](https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs)
 
 * [Jenkins build jobs with parameters](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
