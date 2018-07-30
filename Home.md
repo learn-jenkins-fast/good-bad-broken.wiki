@@ -21,6 +21,8 @@ https://teksystems.instructorled.training
 
 You will be assigned a number between 9986345000 - 9986345015. Wait for your machine assignment before logging in.
 
+For the Windows VM, use the testUser account - it has no password associated with it.
+
 ## Media Downloads
 
 Download media files that demonstrate the labs and demos by clicking on the green download button here:
