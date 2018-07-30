@@ -7,7 +7,7 @@ You will also need this code:
 
  /s /b *.java > file.lst
 
-javadoc -d C:\_javadoc @file.lst
+javadoc -d C:\\_javadoc @file.lst
 
 Full tutorial can be found here:
 
