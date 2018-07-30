@@ -15,7 +15,7 @@ You should have student guides and lab guides. Check your email for a link to do
 As we prepare to start, I am assigning the Introduction section as required reading. (Pages 13 to 25 or something like that?)
 ## Virtual machines
 
-The first order of business is logging into our virtual machines.
+The first order of business is logging into our virtual machines. [VM Assignments](https://github.com/learn-jenkins-fast/rock-paper-scissors/wiki/Virtual-Machine-Assignments)
 
 https://teksystems.instructorled.training
 
