@@ -45,7 +45,6 @@ Here are some interesting links to read before we kick off the course:
 
 * [Using Jenkins environment variables in batch and shell scripts](https://www.theserverside.com/tutorial/Jenkins-environment-variables-list-for-shell-script-build-jobs)
 
-* [Jenkins build jobs with parameters](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
 
 * [Quick fix for Jenkins plugin cert error](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/SunCertPathBuilderException-fix-for-Jenkins-plugin-download)
 
