@@ -12,7 +12,7 @@ You should have student guides and lab guides. Check your email for a link to do
 
 ## Getting started assignment
 
-As we prepare to start, I am assigning the Introduction section as required reading. 
+As we prepare to start, I am assigning the Introduction section as required reading. (Pages 13 to 25 or something like that?)
 ## Virtual machines
 
 The first order of business is logging into our virtual machines.
