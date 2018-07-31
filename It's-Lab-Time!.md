@@ -6,9 +6,11 @@ If you do finish lab 6, keep working through the rest of the labs. Even though w
 
 For lab 8, you may get a little warning message about the use of Bower. Don't let it frighten you. You'll be able to complete the rest of the NodeJS lab successfully despite the message.
 
+## Lab 9 is optional
+
 I would make lab 9 an optional lab. Tackle it only if you've finished all of the others and are interested in building your own plugins.
 
-**Round back at 1pm**
+## Round back at 1pm
 
-**We will round back at 1pm CST** with a talk about the Pipeline and coding around Jenkins jobs. 
+We will round back at 1pm CST with a talk about the Pipeline and coding around Jenkins jobs. 
 
