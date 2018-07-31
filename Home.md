@@ -1,3 +1,8 @@
+Scripted pipeline here:
+
+https://github.com/learn-jenkins-fast/rock-paper-scissors/blob/master/scripted-pipeline
+
+
 # Welcome to the Jenkins Course!
 
 Bookmark this page in your VM and even on your laptop. (**https://goo.gl/D1qeZg**)
