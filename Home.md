@@ -1,4 +1,6 @@
+My phone number is 28nine - 3 one 4 - 571 five
 
+If my audio cuts our or something weird happens, just text me.
 
 
 # Welcome to the Jenkins Course!
