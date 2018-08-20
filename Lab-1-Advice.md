@@ -1,0 +1,1 @@
+In lab 1, the underlining obscures the JENKINS_HOME location. It should be C:\jenkins_home
