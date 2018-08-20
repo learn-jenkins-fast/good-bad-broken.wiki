@@ -22,7 +22,7 @@ The first order of business is logging into our virtual machines. [VM Assignment
 
 https://teksystems.instructorled.training
 
-You will be assigned a number between 9986345000 - 9986345015. Wait for your machine assignment before logging in.
+You will be assigned a number between 2842525701- 2842525715. Wait for your machine assignment before logging in.
 
 For the Windows VM, use the testUser account - it has no password associated with it.
 
