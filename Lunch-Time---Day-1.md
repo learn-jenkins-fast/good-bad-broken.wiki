@@ -1,4 +1,4 @@
-Hey, it's lunch time! We will pick up with some additional lecture at 1pm CST.
+Hey, it's lunch time! We will pick up with some additional lecture at **1pm CST**.
 
 We do have labs to do today. If you have spare time after eating lunch and are extra-eager to knock off a lab or two, feel free to tackle labs 1,2 and 3 in the guide. We may get as far as lab 6 today, so trod through as best you can.
 
