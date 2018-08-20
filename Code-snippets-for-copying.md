@@ -62,18 +62,56 @@ clean install pmd:pmd findbugs:findbugs checkstyle:checkstyle **site**
 
 # Lab 7:
 
-
 java -jar jenkins.war
+
 C:\PF\JenkinsNode1
 
+C:\Setup\git\cuctest
+
+# Lab 8:
+
+C:\Program Files\nodejs
+
+node --version
+bower --version
+
+**(Note that the bower command may give a warning)**
 
 
+var console=require('console');
 
+console.log(process.env.BUILD_NUMBER);
 
+console.log('current directory' + process.cwd());
 
+Lab 9 is optional
 
+Lab 10:
 
+C:\Setup\git\course-pipeline
 
+Lab 11:
 
+http://yourHostName:8080/jenkins
 
+C:\Setup\git\course-jpa
 
+TestApp-build-jsf, TestApp-build-web
+
+C:\Setup\git\course-jsf
+
+C:\Setup\git\course-web
+
+clean install 
+
+TestApp-deploy-web
+
+C:\Setup\git\course-jsf
+
+compiler:testCompile failsafe:integration-test 
+
+C:\Setup\git\course-web
+
+copy %WORKSPACE%\com.example\course-jsf\0.0.1-SNAPSHOT\course-jsf-0.0.1-SNAPSHOT.war "C:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps\course-jsf.war"
+
+copy %WORKSPACE%\com.example\course-web\0.0.1-SNAPSHOT\course-web-0.0.1-SNAPSHOT.war "C:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps\course-web.war"
