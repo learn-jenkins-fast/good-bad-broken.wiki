@@ -14,3 +14,8 @@ There are 6 labs assigned.
 * Distributed Jenkins Builds (Finishing this is an aggressive target)
 
 See how far you get. There will be more time for labs tomorrow as well. Let me know if you have any questions. I'm here until the end of the day. If I'm away from my desk when you ask a question, just send a chat and I'll get back to you ASAP.
+
+## Media Downloads
+Download media files that demonstrate the labs and demos by clicking on the green download button here:
+
+https://github.com/learn-jenkins-fast/media-files
