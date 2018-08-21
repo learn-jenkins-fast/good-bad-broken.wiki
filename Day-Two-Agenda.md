@@ -3,7 +3,7 @@ Here's where we're sailing the Jenkins ship today:
 ## Lecture
 
 * Jenkins plugins
-* Writing Jenkins plugins
+* Remote APIs and writing Jenkins plugins
 * Jenkins pipeline as code
 * Jenkins visual pipeline
 * Jenkins best practices
