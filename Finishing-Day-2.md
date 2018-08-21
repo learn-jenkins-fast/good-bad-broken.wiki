@@ -1,4 +1,6 @@
-It's the end of day two, and all we have left to do are about 100 labs. 
+It's the end of day two, and all we have left to do are about 100 labs. But before that, see how you'd do on this set of 10 Jenkins interview questions. It's a good review of the course material:
+
+[Tough Jenkins interview questions and answers for DevOps people](https://www.theserverside.com/video/10-tough-Jenkins-interview-questions-for-DevOps-engineers)
 
 For me, the priority labs are as follows:
 
