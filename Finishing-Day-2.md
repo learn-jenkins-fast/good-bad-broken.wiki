@@ -2,6 +2,10 @@ It's the end of day two, and all we have left to do are about 100 labs. But befo
 
 [Tough Jenkins interview questions and answers for DevOps people](https://www.theserverside.com/video/10-tough-Jenkins-interview-questions-for-DevOps-engineers)
 
+Here are some other DevOps related questions as well:
+
+[Some tough DevOps interview questions](https://www.theserverside.com/video/Tackle-these-10-sample-DevOps-interview-questions-and-answers)
+
 For me, the priority labs are as follows:
 
 * Lab 1 - Installing Jenkins
