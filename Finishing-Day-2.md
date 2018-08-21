@@ -2,12 +2,12 @@ It's the end of day two, and all we have left to do are about 100 labs.
 
 For me, the priority labs are as follows:
 
-Lab 1 - Installing Jenkins
-Lab 2 - Create a Jenkins job
-Lab 4 - Secure Jenkins
-Lab 6 - Jenkins plugins
-Lab 7 - Distributed builds
-Lab 10 - The Jenkins pipeline as code example
+* Lab 1 - Installing Jenkins
+* Lab 2 - Create a Jenkins job
+* Lab 4 - Secure Jenkins
+* Lab 6 - Jenkins plugins
+* Lab 7 - Distributed builds
+* Lab 10 - The Jenkins pipeline as code example
 
 If you manage to get through those labs, you are awesome and are well on your way to being a DevOps expert.
 
