@@ -1,5 +1,11 @@
 My phone number is 28nine - 3 one 4 - 571 five
 
+Scripted pipeline:
+
+https://github.com/learn-jenkins-fast/rock-paper-scissors/blob/master/scripted-pipeline
+
+
+
 If my audio cuts our or something weird happens, just text me.
 
 
