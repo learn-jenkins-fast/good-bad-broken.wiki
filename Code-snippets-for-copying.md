@@ -16,7 +16,7 @@ C:\Program Files\Java\jdk1.8.0_NN (Fill out the NN part on your own)
 
 Maven 3.3.9 
 
-xcopy /S /Y c:\setup\simple-app\* %WORKSPACE%\*
+xcopy /S /Y c:\setup\simple-app\\* %WORKSPACE%\\*
 
 target/surefire-reports/*.xml 
 
