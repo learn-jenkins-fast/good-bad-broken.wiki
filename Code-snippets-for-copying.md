@@ -52,7 +52,7 @@ E-mail address: 		ordinary.user@example.com
 
 # Lab 6:
 
-xcopy /S /Y c:\setup\simple-app\* %WORKSPACE%\*
+xcopy /S /Y c:\setup\simple-app\\* %WORKSPACE%\\*
 
 clean install pmd:pmd findbugs:findbugs checkstyle:checkstyle
 
