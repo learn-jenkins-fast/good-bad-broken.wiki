@@ -1,5 +1,11 @@
 https://teksystems.instructorled.training
 
+When you first go to the URL, provide your computer id, your name and accept the agreement.
+
+From the lab tab you should be able to click on a photo of the VM and it will start. 
+
+Log in with the **testuser **account.
+
 
 KARTHIKEYAN  7404119601 
 
