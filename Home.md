@@ -50,6 +50,8 @@ Here are some interesting links to read before we kick off the course:
 
 * [Getting started with Jenkins CI: Install and Config](https://www.theserverside.com/tutorial/Need-a-CI-tool-Heres-a-Jenkins-tutorial-for-beginners)
 
+* Video of [getting started with Jenkins](https://searchsoftwarequality.techtarget.com/video/Learn-how-to-install-Jenkins-CI-to-enhance-your-DevOps-skills)
+
 * [How to create your first Jenkins build job](https://www.theserverside.com/tutorial/Create-a-Jenkins-build-job-A-CI-tutorial-for-beginners)
 
 * [Jenkins Git integration with GitHub](https://www.theserverside.com/video/Modify-CI-jobs-with-this-Jenkins-parameterized-build-example)
