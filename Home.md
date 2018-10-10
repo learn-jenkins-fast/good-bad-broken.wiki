@@ -22,7 +22,7 @@ As we prepare to start, I am assigning the Introduction section as required read
 
 You might even want to download the Jenkins war file:
 
-(Choose the **Generic Java Package .war** at the bottom of the download page. **Don't **download the MSI!)
+(Choose the LTS **Generic Java Package .war** at the bottom left of the download page. **Don't **download the MSI!)
 
 https://jenkins.io/download/
 
