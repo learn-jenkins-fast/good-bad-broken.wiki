@@ -1,3 +1,7 @@
+## Some Docker stuff
+
+https://github.com/learn-devops-fast/rock-paper-scissors/wiki/Fun-with-Docker
+
 ## Git Repositories
 
 Here is the repository we used yesterday. Feel free to continue to use this:
