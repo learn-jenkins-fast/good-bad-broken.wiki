@@ -1,3 +1,16 @@
+## Git Repositories
+
+Here is the repository we used yesterday. Feel free to continue to use this:
+
+https://github.com/learn-jenkins-fast/rock-paper-scissors.git
+
+Here is a different repo that uses a Spring Boot application that can be deployed to a container. This is for people who want to play the game on expert level:
+
+https://github.com/learn-devops-fast/spock-lizard-docker.git
+
+echo %JENKINS_HOME%
+
+
 My phone number is 28nine - 3 one 4 - 571 five
 
 
