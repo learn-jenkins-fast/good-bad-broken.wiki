@@ -1,10 +1,6 @@
 https://www.webagesolutions.com/labs/#/
 
-When you first go to the URL, provide your computer id, your name and accept the agreement.
-
-From the lab tab you should be able to click on a photo of the VM and it will start. 
-
-Log in with the **testuser **account.
+Provide your computer name, and the u:p is almost always wasadmin : wasadmin
 
 ## Machine assignments
 
