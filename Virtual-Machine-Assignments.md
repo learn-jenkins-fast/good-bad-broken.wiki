@@ -1,4 +1,4 @@
-https://teksystems.instructorled.training
+https://www.webagesolutions.com/labs/#/
 
 When you first go to the URL, provide your computer id, your name and accept the agreement.
 
