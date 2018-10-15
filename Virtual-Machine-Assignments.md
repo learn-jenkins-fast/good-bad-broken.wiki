@@ -6,6 +6,7 @@ From the lab tab you should be able to click on a photo of the VM and it will st
 
 Log in with the **testuser **account.
 
+## Machine assignments
 
 WA2271-267008-101  Salman Arif
 
