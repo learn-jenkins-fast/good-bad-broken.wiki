@@ -6,6 +6,10 @@ Here is a repository we will use today:
 
 https://github.com/learn-jenkins-fast/rock-paper-scissors.git
 
+You can try this one too, but be careful, it may stream music:
+
+https://github.com/cameronmcnz/rock-paper-scissors.git
+
 You should have student guides and lab guides.
 
 There is a Jenkins Setup file available as well:
