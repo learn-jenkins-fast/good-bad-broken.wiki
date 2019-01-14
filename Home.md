@@ -1,37 +1,16 @@
-## Some Docker stuff
-
-https://github.com/learn-devops-fast/rock-paper-scissors/wiki/Fun-with-Docker
+# Welcome to the Jenkins Course!
 
 ## Git Repositories
 
-Here is the repository we used yesterday. Feel free to continue to use this:
+Here is a repository we will use today:
 
 https://github.com/learn-jenkins-fast/rock-paper-scissors.git
 
-Here is a different repo that uses a Spring Boot application that can be deployed to a container. This is for people who want to play the game on expert level:
+You should have student guides and lab guides.
 
-https://github.com/learn-devops-fast/spock-lizard-docker.git
+There is a Jenkins Setup file available as well:
 
-echo %JENKINS_HOME%
-
-
-My phone number is 28nine - 3 one 4 - 571 five
-
-
-If my audio cuts our or something weird happens, just text me.
-
-
-# Welcome to the Jenkins Course!
-
-Bookmark this page in your VM and even on your laptop. (**https://goo.gl/D1qeZg**)
-
-The shortened link (https://goo.gl/D1qeZg) points to this full URL:
-
-https://github.com/learn-jenkins-fast/rock-paper-scissors/wiki
-
-Short URL: **https://goo.gl/D1qeZg**
-
-You should have student guides and lab guides. Check your email for a link to download those resources.
+https://github.com/learn-jenkins-fast/media-files/blob/master/Jenkins_Setup_20170826.zip
 
 ## Getting started assignment
 
@@ -43,15 +22,6 @@ You might even want to download the Jenkins war file:
 
 https://jenkins.io/download/
 
-## Virtual machines
-
-The first order of business is logging into our virtual machines. [VM Assignments](https://github.com/learn-jenkins-fast/rock-paper-scissors/wiki/Virtual-Machine-Assignments)
-
-https://teksystems.instructorled.training
-
-You will be assigned a number between 2842525701- 2842525715. Wait for your machine assignment before logging in.
-
-For the Windows VM, use the testUser account - it has no password associated with it.
 
 ## Media Downloads
 
