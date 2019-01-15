@@ -1,3 +1,10 @@
+# It's Quiz Time!
+
+Take this 10 question Jenkins quiz and see you how do:
+
+https://www.theserverside.com/quiz/Ten-Jenkins-quiz-questions-to-test-your-install-and-config-IQ
+
+
 # Welcome to the Jenkins Course!
 
 ## Git Repositories
