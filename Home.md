@@ -1,3 +1,10 @@
+#Time for course evals?
+
+Please give this course evaluation link a try:
+
+http://www.metricsthatmatter.com/student/evaluation.asp?k=16324&i=ILT00431042
+
+
 # It's Quiz Time!
 
 Take this 10 question Jenkins quiz and see you how do:
