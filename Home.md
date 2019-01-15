@@ -4,6 +4,11 @@ Take this 10 question Jenkins quiz and see you how do:
 
 https://www.theserverside.com/quiz/Ten-Jenkins-quiz-questions-to-test-your-install-and-config-IQ
 
+# A New Repository
+
+Let's play around with this repository today:
+
+https://github.com/learn-devops-fast/spock-lizard-docker.git
 
 # Welcome to the Jenkins Course!
 
