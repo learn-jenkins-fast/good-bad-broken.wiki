@@ -4,6 +4,10 @@ Take this 10 question Jenkins quiz and see you how do:
 
 https://www.theserverside.com/quiz/Ten-Jenkins-quiz-questions-to-test-your-install-and-config-IQ
 
+When you're done that, see how you'd do on a Jenkins interview:
+
+https://www.theserverside.com/video/10-tough-Jenkins-interview-questions-for-DevOps-engineers
+
 # A New Repository
 
 Let's play around with this repository today:
